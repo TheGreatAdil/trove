@@ -65,6 +65,7 @@ How the app uses Tauri today:
 | Open / save dialogs | `tauri-plugin-dialog` |
 | Double-click to open | `bundle.fileAssociations` for the installer, plus `tauri-plugin-single-instance` to hand files to the running window |
 | OS and version | A small plugin's init script sets `window.__TROVE_OS__` before the page's scripts run |
+| No title bar on macOS | `"titleBarStyle": "Overlay"` with `hiddenTitle` and `trafficLightPosition` (the lights' centre lands about 2pt above `y`); `data-tauri-drag-region` on the sidebar top and the window edge, which needs `core:window:allow-start-dragging` |
 
 Planned window features:
 

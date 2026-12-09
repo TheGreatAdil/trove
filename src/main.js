@@ -1490,6 +1490,8 @@ function applyWindowCorners() {
   const r = windowRadius(window.__TROVE_OS__);
   document.documentElement.classList.toggle('round-window', r > 0);
   document.documentElement.style.setProperty('--r-window', `${r}px`);
+  // macOS draws the traffic lights over the page (titleBarStyle Overlay); styles.css makes room.
+  document.documentElement.classList.toggle('mac', window.__TROVE_OS__?.name === 'macos');
 }
 
 /* ───────── boot ───────── */
